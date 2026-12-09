@@ -1,0 +1,10 @@
+# Secrets: keep API keys in .env, never commit it
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
